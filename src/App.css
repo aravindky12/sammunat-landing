@@ -1,38 +1,141 @@
-.App {
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Base */
+.app {
+  color: #111827;
+  background-color: #ffffff;
+  line-height: 1.6;
+}
+
+/* Header */
+.header {
+  padding: 22px 64px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.brand {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+}
+
+/* Main Section */
+.main {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 110px 24px 90px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.main h1 {
+  font-size: 42px;
+  font-weight: 700;
+  letter-spacing: -0.6px;
+  line-height: 1.25;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+.subtitle {
+  margin-top: 18px;
+  font-size: 18px;
+  color: #475569;
+  max-width: 680px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Buttons */
+.actions {
+  margin-top: 36px;
+}
+
+.btn {
+  padding: 13px 30px;
+  font-size: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 0 10px;
+  transition: all 0.2s ease;
+}
+
+.primary {
+  background-color: #111827;
+  color: #ffffff;
+  border: none;
+}
+
+.primary:hover {
+  background-color: #000000;
+}
+
+.outline {
+  background-color: transparent;
+  color: #111827;
+  border: 1px solid #e5e7eb;
+}
+
+.outline:hover {
+  background-color: #f9fafb;
+}
+
+/* Meta text */
+.meta {
+  margin-top: 30px;
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+/* Info Section */
+.info {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 80px 24px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px;
+  text-align: center;
+}
+
+.info h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.info p {
+  font-size: 15px;
+  color: #6b7280;
+  max-width: 260px;
+  margin: 0 auto;
+}
+
+/* Footer */
+.footer {
+  border-top: 1px solid #f1f5f9;
+  text-align: center;
+  padding: 22px;
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .info {
+    grid-template-columns: 1fr;
+    gap: 32px;
   }
-}
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+  .main h1 {
+    font-size: 34px;
   }
-  to {
-    transform: rotate(360deg);
+
+  .header {
+    padding: 20px 28px;
   }
 }
